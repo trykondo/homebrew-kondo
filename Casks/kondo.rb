@@ -1,6 +1,6 @@
 cask "kondo" do
-  version "1.2.59"
-  sha256 "a492a620e68ca955ee5e73e9a366f6030db48a4bb77901b19fb26b910e386081"
+  version "1.2.60"
+  sha256 "c15d547e4a59f549ed3bab8eec33528b4147eae6127735e7cc0b8c5fa0fced66"
 
   url "https://releases.trykondo.com/desktop/Kondo_#{version}_universal.dmg"
   name "Kondo"
